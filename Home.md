@@ -29,7 +29,7 @@ CO2センサは2000円程度と高額なうえ日本の店では購入できな�
 - RaspberryPi3にAndroidThingsの[セットアップ](https://developer.android.com/things/hardware/raspberrypi.html)
 
 # 回路図
-KiCADプロジェクト
+KiCADプロジェクト<br>
 https://github.com/zeus3110/IoTStationSchematic
-閲覧用PDF
+閲覧用PDF<br>
 https://github.com/zeus3110/IoTStationSchematic/blob/master/iot_gadget_cpu.pdf
