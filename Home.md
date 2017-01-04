@@ -39,6 +39,8 @@ https://github.com/zeus3110/IoTStationSchematic/blob/master/iot_gadget_cpu.pdf
 秋月製のBME280センサモジュールを使用する場合はブレッドボード上に組み立てる前にモジュール内のジャンパを接続してI2Cバスで接続できるようにする必要があります。<br>
 TSL2561のAddrピンはGNDに接続してI2Cのスレーブアドレスは0x29にします。未接続の場合のスレーブアドレスは0x39となり紫外線センサVEML6070と重複してしまいます。<br>
 
+![board1](https://cloud.githubusercontent.com/assets/18568778/21640422/d76b9662-d2b8-11e6-8fab-716063a5afe4.jpg)
+
 # 接続構成の解説
 ## ポート
 CO2センサMH-Z19以外のセンサはI2Cで接続しています。<br>
